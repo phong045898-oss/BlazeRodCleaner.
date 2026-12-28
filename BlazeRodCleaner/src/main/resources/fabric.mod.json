@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "blaze_rod_cleaner",
+  "version": "${version}",
+  "name": "Blaze Rod Cleaner",
+  "description": "Automatically drops only Blaze Rod stacks from the player's main inventory.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.phong.blazerodcleaner.BlazeRodCleanerClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
